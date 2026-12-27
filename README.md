@@ -2,6 +2,8 @@
 
 An intelligent business operating system powered by **DronaHQ Agent Webhooks**. This application provides real-time cashflow management, pricing intelligence, and supplier advisory to help SMEs optimize their operations, manage finances, and maximize growth.
 
+
+> **Turn business data into practical decisions:** Explore cash flow, pricing, supplier performance, and growth scenarios from one SME-focused dashboard.
 ## Key Features
 
 - **Real-Time Dashboard**: Comprehensive view of your business health, tracking Total Revenue, Net Profit, Cash Flow, and Pending Receivables.
